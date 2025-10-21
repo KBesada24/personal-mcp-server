@@ -1,0 +1,53 @@
+**Software Engineering Interview Preparation Checklist**
+
+**Data Structures & Algorithms**
+- Arrays, linked lists, stacks, queues
+- Trees (binary, BST, balanced trees)
+- Graphs (traversal, shortest path, topological sort)
+- Hash tables/maps
+- Sorting and searching algorithms
+- Dynamic programming concepts
+- Time and space complexity analysis (Big O)
+
+**System Design**
+- Scalability and load balancing
+- Database design (SQL vs NoSQL)
+- Caching strategies
+- API design
+- Microservices architecture
+- Message queues and event-driven systems
+- Distributed systems concepts
+
+**Object-Oriented Programming**
+- Classes, inheritance, polymorphism
+- Encapsulation and abstraction
+- SOLID principles
+- Design patterns (singleton, factory, observer, etc.)
+
+**Programming Fundamentals**
+- Variables, data types, control flow
+- Functions and scope
+- Error handling and exceptions
+- Recursion
+- Memory management basics
+
+**Tools & Technologies**
+- Version control (Git)
+- Testing (unit tests, integration tests)
+- Debugging techniques
+- Code review practices
+- CI/CD pipelines
+
+**Behavioral & Soft Skills**
+- Explain your thought process clearly
+- Ask clarifying questions
+- Discuss trade-offs
+- Walk through examples
+- Handle ambiguity
+- Problem-solving approach
+
+**Practice Areas**
+- LeetCode/HackerRank problems
+- Mock interviews
+- Whiteboarding exercises
+- Code reviews of your own projects
